@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0709-to-lower-case](https://github.com/austinjijo2008/leetcode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/austinjijo2008/leetcode/tree/master/0796-rotate-string) |
 | [0917-reverse-only-letters](https://github.com/austinjijo2008/leetcode/tree/main/0917-reverse-only-letters/) | Easy |
+| [1108-defanging-an-ip-address](https://github.com/austinjijo2008/leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1234-replace-the-substring-for-balanced-string](https://github.com/austinjijo2008/leetcode/tree/main/1234-replace-the-substring-for-balanced-string/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/austinjijo2008/leetcode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1392-longest-happy-prefix](https://github.com/austinjijo2008/leetcode/tree/master/1392-longest-happy-prefix) |
